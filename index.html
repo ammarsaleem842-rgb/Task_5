@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,51 +9,45 @@
     <meta name="author" content="Tooplate">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!--
-        Tooplate 2151 Winter Gallery Clone
-        HTML and CSS only — no JavaScript, no CSS library
-    -->
-
-    <!-- CSS-only filter radio inputs (must be at body root so ~ reaches gallery) -->
-    <input type="radio" name="filter" id="filter-all"         class="filter-input" checked>
-    <input type="radio" name="filter" id="filter-landscapes"  class="filter-input">
+    <input type="radio" name="filter" id="filter-all" class="filter-input" checked>
+    <input type="radio" name="filter" id="filter-landscapes" class="filter-input">
     <input type="radio" name="filter" id="filter-decorations" class="filter-input">
-    <input type="radio" name="filter" id="filter-food"        class="filter-input">
-    <input type="radio" name="filter" id="filter-family"      class="filter-input">
-
-    <!-- ========== NAVIGATION ========== -->
+    <input type="radio" name="filter" id="filter-food" class="filter-input">
+    <input type="radio" name="filter" id="filter-family" class="filter-input">
     <nav id="main-nav">
         <div class="nav-container">
             <a href="#home" class="logo">
-                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                    <path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"/>
-                    <circle cx="12" cy="12" r="2"/>
-                    <circle cx="12" cy="2"  r="1.5"/>
-                    <circle cx="12" cy="22" r="1.5"/>
-                    <circle cx="2"  cy="12" r="1.5"/>
-                    <circle cx="22" cy="12" r="1.5"/>
-                    <circle cx="6"  cy="6"  r="1.5"/>
-                    <circle cx="18" cy="18" r="1.5"/>
-                    <circle cx="6"  cy="18" r="1.5"/>
-                    <circle cx="18" cy="6"  r="1.5"/>
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    aria-hidden="true">
+                    <path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6" />
+                    <circle cx="12" cy="12" r="2" />
+                    <circle cx="12" cy="2" r="1.5" />
+                    <circle cx="12" cy="22" r="1.5" />
+                    <circle cx="2" cy="12" r="1.5" />
+                    <circle cx="22" cy="12" r="1.5" />
+                    <circle cx="6" cy="6" r="1.5" />
+                    <circle cx="18" cy="18" r="1.5" />
+                    <circle cx="6" cy="18" r="1.5" />
+                    <circle cx="18" cy="6" r="1.5" />
                 </svg>
                 WINTER
             </a>
             <ul class="nav-links">
-                <li><a href="#home"    id="nav-home">Home</a></li>
+                <li><a href="#home" id="nav-home">Home</a></li>
                 <li><a href="#gallery" id="nav-gallery">Gallery</a></li>
-                <li><a href="#about"   id="nav-about">About</a></li>
+                <li><a href="#about" id="nav-about">About</a></li>
                 <li><a href="#contact" id="nav-contact">Contact</a></li>
             </ul>
         </div>
     </nav>
-
-    <!-- ========== HERO SECTION ========== -->
     <section class="hero" id="home">
         <div class="hero-bg hero-bg-1"></div>
         <div class="hero-bg hero-bg-2"></div>
@@ -63,22 +58,17 @@
             <a href="#gallery" class="hero-btn">View Gallery</a>
         </div>
     </section>
-
-    <!-- ========== FILTER SECTION ========== -->
     <section class="filter-container">
         <div class="filter-buttons">
-            <label for="filter-all"         class="filter-btn" id="btn-all">All</label>
-            <label for="filter-landscapes"  class="filter-btn" id="btn-landscapes">Landscapes</label>
+            <label for="filter-all" class="filter-btn" id="btn-all">All</label>
+            <label for="filter-landscapes" class="filter-btn" id="btn-landscapes">Landscapes</label>
             <label for="filter-decorations" class="filter-btn" id="btn-decorations">Decorations</label>
-            <label for="filter-food"        class="filter-btn" id="btn-food">Food</label>
-            <label for="filter-family"      class="filter-btn" id="btn-family">Family</label>
+            <label for="filter-food" class="filter-btn" id="btn-food">Food</label>
+            <label for="filter-family" class="filter-btn" id="btn-family">Family</label>
         </div>
     </section>
-
-    <!-- ========== GALLERY SECTION ========== -->
     <section class="gallery-container" id="gallery">
         <div class="gallery-grid">
-
             <div class="gallery-item tall landscapes" id="img-mountain-snow">
                 <img src="images/gallery1.jpg" alt="Mountain Snow">
                 <div class="gallery-overlay">
@@ -178,15 +168,21 @@
         </div>
     </section>
 
-    <!-- ========== ABOUT SECTION ========== -->
+
     <section class="about-section" id="about">
         <h2>About</h2>
         <div class="about-content">
 
             <div class="about-text">
-                <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that blankets the world during the coldest months.</p>
-                <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I aim to preserve the fleeting magic of winter—the way light dances on ice crystals, the cozy comfort of holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
-                <p>My photography has been featured in various publications and exhibitions, and I continue to explore new ways to capture the essence of winter's wonder.</p>
+                <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each
+                    photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that
+                    blankets the world during the coldest months.</p>
+                <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in
+                    winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I aim
+                    to preserve the fleeting magic of winter—the way light dances on ice crystals, the cozy comfort of
+                    holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
+                <p>My photography has been featured in various publications and exhibitions, and I continue to explore
+                    new ways to capture the essence of winter's wonder.</p>
             </div>
 
             <div class="about-side">
@@ -207,8 +203,6 @@
 
         </div>
     </section>
-
-    <!-- ========== CONTACT SECTION ========== -->
     <section class="contact-section" id="contact">
         <h2>Get in Touch</h2>
         <p class="contact-intro">Let's work together to capture your winter moments</p>
@@ -225,7 +219,8 @@
                 </div>
                 <div class="form-group">
                     <label for="contact-message">Message</label>
-                    <textarea id="contact-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Your message..."
+                        required></textarea>
                 </div>
                 <button type="submit" class="submit-btn" id="submit-btn">Send Message</button>
             </form>
@@ -241,16 +236,17 @@
                 </div>
                 <div class="contact-item" id="contact-location-item">
                     <span class="contact-icon">📍</span>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Colorado+USA" target="_blank" rel="noopener">Colorado, USA</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Colorado+USA" target="_blank"
+                        rel="noopener">Colorado, USA</a>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- ========== FOOTER ========== -->
     <footer id="main-footer">
-        <p>© 2026 Winter Portfolio &bull; Designed by <a rel="nofollow" href="https://www.tooplate.com" target="_blank">Tooplate</a></p>
+        <p>© 2026 Winter Portfolio &bull; Designed by <a rel="nofollow" href="https://www.tooplate.com"
+                target="_blank">Tooplate</a></p>
     </footer>
 
 </body>
+
 </html>

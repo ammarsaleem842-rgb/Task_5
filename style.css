@@ -1,30 +1,23 @@
-/* ==============================================
-   Tooplate 2151 Winter Gallery — CSS Clone
-   HTML & CSS only, no JS, no CSS library
-   ============================================== */
-
 @charset "utf-8";
 
-/* ============ CSS VARIABLES ============ */
 :root {
-    --color-snow:         #fafbfc;
-    --color-ice:          #e8f4f8;
-    --color-frost:        #d4e9f2;
-    --color-winter-blue:  #7ba8bd;
-    --color-slate:        #4a5f6d;
-    --color-charcoal:     #2c3e50;
-    --color-white:        #ffffff;
+    --color-snow: #fafbfc;
+    --color-ice: #e8f4f8;
+    --color-frost: #d4e9f2;
+    --color-winter-blue: #7ba8bd;
+    --color-slate: #4a5f6d;
+    --color-charcoal: #2c3e50;
+    --color-white: #ffffff;
     --color-overlay-dark: rgba(44, 62, 80, 0.55);
 
     --font-serif: 'Cormorant Garamond', Georgia, serif;
-    --font-sans:  'Montserrat', Arial, sans-serif;
+    --font-sans: 'Montserrat', Arial, sans-serif;
 
     --transition: 0.35s ease;
-    --radius:     4px;
-    --max-width:  1400px;
+    --radius: 4px;
+    --max-width: 1400px;
 }
 
-/* ============ RESET ============ */
 *,
 *::before,
 *::after {
@@ -37,7 +30,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* ============ BODY ============ */
 body {
     font-family: var(--font-sans);
     background: linear-gradient(135deg, var(--color-snow) 0%, var(--color-ice) 100%);
@@ -58,9 +50,10 @@ a {
     text-decoration: none;
 }
 
-ul { list-style: none; }
+ul {
+    list-style: none;
+}
 
-/* Hide filter radio inputs completely */
 .filter-input {
     position: absolute;
     opacity: 0;
@@ -69,7 +62,6 @@ ul { list-style: none; }
     height: 0;
 }
 
-/* ============ NAVIGATION ============ */
 #main-nav {
     position: fixed;
     top: 0;
@@ -92,7 +84,6 @@ ul { list-style: none; }
     align-items: center;
 }
 
-/* Logo */
 .logo {
     font-family: var(--font-serif);
     font-size: 1.8rem;
@@ -106,7 +97,9 @@ ul { list-style: none; }
     transition: color var(--transition);
 }
 
-.logo:hover { color: var(--color-winter-blue); }
+.logo:hover {
+    color: var(--color-winter-blue);
+}
 
 .logo-icon {
     width: 26px;
@@ -116,9 +109,10 @@ ul { list-style: none; }
     flex-shrink: 0;
 }
 
-.logo:hover .logo-icon { opacity: 1; }
+.logo:hover .logo-icon {
+    opacity: 1;
+}
 
-/* Nav Links */
 .nav-links {
     display: flex;
     gap: 2.5rem;
@@ -136,7 +130,6 @@ ul { list-style: none; }
     transition: color var(--transition);
 }
 
-/* Snowflake indicator above nav link */
 .nav-links a::before {
     content: '❄';
     position: absolute;
@@ -154,9 +147,10 @@ ul { list-style: none; }
     transform: translateX(-50%) translateY(-2px);
 }
 
-.nav-links a:hover { color: var(--color-winter-blue); }
+.nav-links a:hover {
+    color: var(--color-winter-blue);
+}
 
-/* Underline bar on hover */
 .nav-links a::after {
     content: '';
     position: absolute;
@@ -169,12 +163,13 @@ ul { list-style: none; }
     transition: transform var(--transition);
 }
 
-.nav-links a:hover::after { transform: scaleX(1); }
+.nav-links a:hover::after {
+    transform: scaleX(1);
+}
 
-/* ============ HERO SECTION ============ */
 .hero {
     position: relative;
-    margin-top: 76px; /* nav height offset */
+    margin-top: 76px;
     padding: 12rem 2rem 10rem;
     text-align: center;
     overflow: hidden;
@@ -184,20 +179,16 @@ ul { list-style: none; }
     justify-content: center;
 }
 
-/* Frosted glass overlay on top of background images */
 .hero::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        160deg,
-        rgba(250, 251, 252, 0.82) 0%,
-        rgba(232, 244, 248, 0.88) 100%
-    );
+    background: linear-gradient(160deg,
+            rgba(250, 251, 252, 0.82) 0%,
+            rgba(232, 244, 248, 0.88) 100%);
     z-index: 2;
 }
 
-/* Background images — CSS keyframe slideshow */
 .hero-bg {
     position: absolute;
     inset: 0;
@@ -226,14 +217,32 @@ ul { list-style: none; }
 }
 
 @keyframes heroSlide {
-    0%   { opacity: 0;    transform: scale(1.08); }
-    8%   { opacity: 1;    transform: scale(1); }
-    30%  { opacity: 1;    transform: scale(1); }
-    38%  { opacity: 0;    transform: scale(1.04); }
-    100% { opacity: 0;    transform: scale(1.08); }
+    0% {
+        opacity: 0;
+        transform: scale(1.08);
+    }
+
+    8% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    30% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    38% {
+        opacity: 0;
+        transform: scale(1.04);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.08);
+    }
 }
 
-/* Hero Text */
 .hero-content {
     position: relative;
     z-index: 3;
@@ -278,7 +287,6 @@ ul { list-style: none; }
     border-color: var(--color-winter-blue);
 }
 
-/* ============ FILTER SECTION ============ */
 .filter-container {
     padding: 3rem 2rem 1.5rem;
     text-align: center;
@@ -316,28 +324,23 @@ ul { list-style: none; }
     transform: translateY(-1px);
 }
 
-/* Active filter button — highlight whichever radio is checked */
-#filter-all:checked         ~ .filter-container label[for="filter-all"],
-#filter-landscapes:checked  ~ .filter-container label[for="filter-landscapes"],
-#filter-decorations:checked ~ .filter-container label[for="filter-decorations"],
-#filter-food:checked        ~ .filter-container label[for="filter-food"],
-#filter-family:checked      ~ .filter-container label[for="filter-family"] {
+#filter-all:checked~.filter-container label[for="filter-all"],
+#filter-landscapes:checked~.filter-container label[for="filter-landscapes"],
+#filter-decorations:checked~.filter-container label[for="filter-decorations"],
+#filter-food:checked~.filter-container label[for="filter-food"],
+#filter-family:checked~.filter-container label[for="filter-family"] {
     background: var(--color-winter-blue);
     color: var(--color-white);
     border-color: var(--color-winter-blue);
 }
 
-/* ============ GALLERY — CSS-ONLY FILTERING ============ */
-
-/* When a specific category is selected, hide non-matching items */
-#filter-landscapes:checked  ~ .gallery-container .gallery-item:not(.landscapes),
-#filter-decorations:checked ~ .gallery-container .gallery-item:not(.decorations),
-#filter-food:checked        ~ .gallery-container .gallery-item:not(.food),
-#filter-family:checked      ~ .gallery-container .gallery-item:not(.family) {
+#filter-landscapes:checked~.gallery-container .gallery-item:not(.landscapes),
+#filter-decorations:checked~.gallery-container .gallery-item:not(.decorations),
+#filter-food:checked~.gallery-container .gallery-item:not(.food),
+#filter-family:checked~.gallery-container .gallery-item:not(.family) {
     display: none;
 }
 
-/* ============ GALLERY SECTION ============ */
 .gallery-container {
     padding: 1.5rem 2rem 5rem;
     max-width: var(--max-width);
@@ -351,12 +354,10 @@ ul { list-style: none; }
     gap: 12px;
 }
 
-/* Tall items span 2 rows */
 .gallery-item.tall {
     grid-row: span 2;
 }
 
-/* Gallery Item */
 .gallery-item {
     position: relative;
     overflow: hidden;
@@ -377,16 +378,13 @@ ul { list-style: none; }
     transform: scale(1.07);
 }
 
-/* Gallery Overlay */
 .gallery-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(44, 62, 80, 0.75) 0%,
-        rgba(44, 62, 80, 0.1) 60%,
-        transparent 100%
-    );
+    background: linear-gradient(to top,
+            rgba(44, 62, 80, 0.75) 0%,
+            rgba(44, 62, 80, 0.1) 60%,
+            transparent 100%);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -425,7 +423,6 @@ ul { list-style: none; }
     transform: translateY(0);
 }
 
-/* ============ ABOUT SECTION ============ */
 .about-section {
     padding: 7rem 2rem;
     background: var(--color-white);
@@ -435,7 +432,9 @@ ul { list-style: none; }
 .about-section::before {
     content: '';
     position: absolute;
-    top: 0; left: 0; right: 0;
+    top: 0;
+    left: 0;
+    right: 0;
     height: 3px;
     background: linear-gradient(90deg, var(--color-frost), var(--color-winter-blue), var(--color-frost));
 }
@@ -477,9 +476,10 @@ ul { list-style: none; }
     margin-bottom: 1.5rem;
 }
 
-.about-text p:last-child { margin-bottom: 0; }
+.about-text p:last-child {
+    margin-bottom: 0;
+}
 
-/* About Image */
 .about-image {
     border-radius: var(--radius);
     overflow: hidden;
@@ -504,9 +504,10 @@ ul { list-style: none; }
     transition: transform 0.6s ease;
 }
 
-.about-image:hover img { transform: scale(1.04); }
+.about-image:hover img {
+    transform: scale(1.04);
+}
 
-/* Stats */
 .about-stats {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -545,7 +546,6 @@ ul { list-style: none; }
     margin-top: 0.3rem;
 }
 
-/* ============ CONTACT SECTION ============ */
 .contact-section {
     padding: 7rem 2rem;
     background: linear-gradient(135deg, var(--color-snow) 0%, var(--color-ice) 100%);
@@ -590,7 +590,6 @@ ul { list-style: none; }
     align-items: start;
 }
 
-/* Form */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -660,7 +659,6 @@ ul { list-style: none; }
     transform: translateY(-2px);
 }
 
-/* Contact Info Panel */
 .contact-info {
     display: flex;
     flex-direction: column;
@@ -705,9 +703,10 @@ ul { list-style: none; }
     transition: color var(--transition);
 }
 
-.contact-item a:hover { color: var(--color-winter-blue); }
+.contact-item a:hover {
+    color: var(--color-winter-blue);
+}
 
-/* ============ FOOTER ============ */
 #main-footer {
     background: var(--color-charcoal);
     color: rgba(255, 255, 255, 0.55);
@@ -724,9 +723,10 @@ ul { list-style: none; }
     transition: color var(--transition);
 }
 
-#main-footer a:hover { color: var(--color-frost); }
+#main-footer a:hover {
+    color: var(--color-frost);
+}
 
-/* ============ RESPONSIVE — TABLET ============ */
 @media (max-width: 1024px) {
 
     .gallery-grid {
@@ -755,12 +755,15 @@ ul { list-style: none; }
     }
 }
 
-/* ============ RESPONSIVE — MOBILE ============ */
 @media (max-width: 768px) {
 
-    #main-nav { padding: 1rem 1.2rem; }
+    #main-nav {
+        padding: 1rem 1.2rem;
+    }
 
-    .logo { font-size: 1.4rem; }
+    .logo {
+        font-size: 1.4rem;
+    }
 
     .nav-links {
         gap: 1.2rem;
@@ -772,7 +775,9 @@ ul { list-style: none; }
         padding-top: 0;
     }
 
-    .nav-links a::before { display: none; }
+    .nav-links a::before {
+        display: none;
+    }
 
     .hero {
         padding: 8rem 1.5rem 6rem;
@@ -785,10 +790,17 @@ ul { list-style: none; }
         gap: 8px;
     }
 
-    .gallery-overlay { opacity: 1; }
+    .gallery-overlay {
+        opacity: 1;
+    }
 
-    .gallery-title { transform: none; }
-    .gallery-category { transform: none; }
+    .gallery-title {
+        transform: none;
+    }
+
+    .gallery-category {
+        transform: none;
+    }
 
     .about-section,
     .contact-section {
@@ -824,5 +836,7 @@ ul { list-style: none; }
         font-size: 0.7rem;
     }
 
-    .hero-content h1 { letter-spacing: 3px; }
+    .hero-content h1 {
+        letter-spacing: 3px;
+    }
 }
