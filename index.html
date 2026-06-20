@@ -1,15 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Winter Portfolio - Photography Gallery</title>
+    <meta name="description" content="Winter Portfolio Photography Gallery — A Collection of Frozen Beauty">
+    <meta name="author" content="Tooplate">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-</body>
+    <!--
+        Tooplate 2151 Winter Gallery Clone
+        HTML and CSS only — no JavaScript, no CSS library
+    -->
 
+    <!-- CSS-only filter radio inputs (must be at body root so ~ reaches gallery) -->
+    <input type="radio" name="filter" id="filter-all"         class="filter-input" checked>
+    <input type="radio" name="filter" id="filter-landscapes"  class="filter-input">
+    <input type="radio" name="filter" id="filter-decorations" class="filter-input">
+    <input type="radio" name="filter" id="filter-food"        class="filter-input">
+    <input type="radio" name="filter" id="filter-family"      class="filter-input">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"/>
+                    <circle cx="12" cy="12" r="2"/>
+                    <circle cx="12" cy="2"  r="1.5"/>
+                    <circle cx="12" cy="22" r="1.5"/>
+                    <circle cx="2"  cy="12" r="1.5"/>
+                    <circle cx="22" cy="12" r="1.5"/>
+                    <circle cx="6"  cy="6"  r="1.5"/>
+                    <circle cx="18" cy="18" r="1.5"/>
+                    <circle cx="6"  cy="18" r="1.5"/>
+                    <circle cx="18" cy="6"  r="1.5"/>
+                </svg>
+                WINTER
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home"    id="nav-home">Home</a></li>
+                <li><a href="#gallery" id="nav-gallery">Gallery</a></li>
+                <li><a href="#about"   id="nav-about">About</a></li>
+                <li><a href="#contact" id="nav-contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg hero-bg-1"></div>
+        <div class="hero-bg hero-bg-2"></div>
+        <div class="hero-bg hero-bg-3"></div>
+        <div class="hero-content">
+            <h1>Winter Moments</h1>
+            <p>A Collection of Frozen Beauty</p>
+            <a href="#gallery" class="hero-btn">View Gallery</a>
+        </div>
+    </section>
+
+    <!-- ========== FILTER SECTION ========== -->
+    <section class="filter-container">
+        <div class="filter-buttons">
+            <label for="filter-all"         class="filter-btn" id="btn-all">All</label>
+            <label for="filter-landscapes"  class="filter-btn" id="btn-landscapes">Landscapes</label>
+            <label for="filter-decorations" class="filter-btn" id="btn-decorations">Decorations</label>
+            <label for="filter-food"        class="filter-btn" id="btn-food">Food</label>
+            <label for="filter-family"      class="filter-btn" id="btn-family">Family</label>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery-container" id="gallery">
+        <div class="gallery-grid">
+
+            <div class="gallery-item tall landscapes" id="img-mountain-snow">
+                <img src="images/gallery1.jpg" alt="Mountain Snow">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Mountain Snow</h3>
+                    <p class="gallery-category">Landscapes</p>
+                </div>
+            </div>
+
+            <div class="gallery-item decorations" id="img-ornament-detail">
+                <img src="images/gallery2.jpg" alt="Ornament Detail">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Ornament Detail</h3>
+                    <p class="gallery-category">Decorations</p>
+                </div>
+            </div>
+
+            <div class="gallery-item food" id="img-winter-warmth">
+                <img src="images/gallery3.jpg" alt="Winter Warmth">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Winter Warmth</h3>
+                    <p class="gallery-category">Food</p>
+                </div>
+            </div>
+
+            <div class="gallery-item landscapes" id="img-frozen-lake">
+                <img src="images/gallery4.jpg" alt="Frozen Lake">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Frozen Lake</h3>
+                    <p class="gallery-category">Landscapes</p>
+                </div>
+            </div>
+
+            <div class="gallery-item family" id="img-family-joy">
+                <img src="images/gallery5.jpg" alt="Family Joy">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Family Joy</h3>
+                    <p class="gallery-category">Family</p>
+                </div>
+            </div>
+
+            <div class="gallery-item decorations" id="img-holiday-lights">
+                <img src="images/gallery6.jpg" alt="Holiday Lights">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Holiday Lights</h3>
+                    <p class="gallery-category">Decorations</p>
+                </div>
+            </div>
+
+            <div class="gallery-item food" id="img-festive-treats">
+                <img src="images/gallery7.jpg" alt="Festive Treats">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Festive Treats</h3>
+                    <p class="gallery-category">Food</p>
+                </div>
+            </div>
+
+            <div class="gallery-item tall landscapes" id="img-winter-forest">
+                <img src="images/gallery8.jpg" alt="Winter Forest">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Winter Forest</h3>
+                    <p class="gallery-category">Landscapes</p>
+                </div>
+            </div>
+
+            <div class="gallery-item family" id="img-winter-together">
+                <img src="images/gallery9.jpg" alt="Winter Together">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Winter Together</h3>
+                    <p class="gallery-category">Family</p>
+                </div>
+            </div>
+
+            <div class="gallery-item decorations" id="img-gift-wrapping">
+                <img src="images/gallery10.jpg" alt="Gift Wrapping">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Gift Wrapping</h3>
+                    <p class="gallery-category">Decorations</p>
+                </div>
+            </div>
+
+            <div class="gallery-item landscapes" id="img-snowy-path">
+                <img src="images/gallery11.jpg" alt="Snowy Path">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Snowy Path</h3>
+                    <p class="gallery-category">Landscapes</p>
+                </div>
+            </div>
+
+            <div class="gallery-item food" id="img-cozy-drinks">
+                <img src="images/gallery12.jpg" alt="Cozy Drinks">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Cozy Drinks</h3>
+                    <p class="gallery-category">Food</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about-section" id="about">
+        <h2>About</h2>
+        <div class="about-content">
+
+            <div class="about-text">
+                <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that blankets the world during the coldest months.</p>
+                <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I aim to preserve the fleeting magic of winter—the way light dances on ice crystals, the cozy comfort of holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
+                <p>My photography has been featured in various publications and exhibitions, and I continue to explore new ways to capture the essence of winter's wonder.</p>
+            </div>
+
+            <div class="about-side">
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Photographer">
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Photos Captured</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact-section" id="contact">
+        <h2>Get in Touch</h2>
+        <p class="contact-intro">Let's work together to capture your winter moments</p>
+
+        <div class="contact-layout">
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="submit-btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="contact-item" id="contact-email-item">
+                    <span class="contact-icon">📧</span>
+                    <a href="mailto:info@winterportfolio.com">info@winterportfolio.com</a>
+                </div>
+                <div class="contact-item" id="contact-phone-item">
+                    <span class="contact-icon">📱</span>
+                    <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                </div>
+                <div class="contact-item" id="contact-location-item">
+                    <span class="contact-icon">📍</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Colorado+USA" target="_blank" rel="noopener">Colorado, USA</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="main-footer">
+        <p>© 2026 Winter Portfolio &bull; Designed by <a rel="nofollow" href="https://www.tooplate.com" target="_blank">Tooplate</a></p>
+    </footer>
+
+</body>
 </html>
